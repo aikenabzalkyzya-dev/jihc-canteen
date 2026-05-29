@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "561166094477",
+    "project_id": "jihc-canteenapp",
+    "storage_bucket": "jihc-canteenapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561166094477:android:b1c6c178584fcb8cf612c4",
+        "android_client_info": {
+          "package_name": "com.orbit.canteen.orbit_canteen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561166094477-mdn14vj5bjgqe21fus0h9m9e93ebjfff.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.orbit.canteen.orbit_canteen",
+            "certificate_hash": "0c23c0a4532a2a08cb21627d0489d35f51ee4887"
+          }
+        },
+        {
+          "client_id": "561166094477-5m33g2h26kiuep86eajc2pma1egkb39h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL9iv9Z5r2zfUvHxeHWDEMuJfmgZmLHQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561166094477-5m33g2h26kiuep86eajc2pma1egkb39h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "561166094477-ga2rhr4b7e23vamq446r7dc12kj058b7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.orbit.canteen.orbitCanteen"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
